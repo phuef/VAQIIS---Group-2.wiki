@@ -1,3 +1,4 @@
+```
 {
  "_id" : <String>,
  "coordinates":
@@ -10,3 +11,4 @@
  "pm2,5": <integer>,
  "timestamp": <date>
 }
+```
